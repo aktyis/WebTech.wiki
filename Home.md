@@ -23,9 +23,12 @@ Proposed pages:
 02. Login page
 03. Admin page
 04. Subject selection page
+05. Home Page(For student , for faculty)
 
 
 Proposed database tables:
 -------------------------
 01. students
-02. subjects 
+02. subjects List
+04. Selected subject List
+05. Login Table
