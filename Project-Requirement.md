@@ -1,5 +1,6 @@
 General Project Requirements:
 •	 It should allow users to Login and Register with the system
+
 •	A user’s personal information should not be accessible to any other user (each user must login before they     can use any  features of the system apart from login & register)
 •	Your project must make use of the following technologies:
 o	Html/CSS/JS – To ensure good user experience and client-side form validation
