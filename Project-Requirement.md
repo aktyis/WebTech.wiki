@@ -7,8 +7,11 @@ General Project Requirements:
 3.	Your project must make use of the following technologies:
 
 	a. Html/CSS/JS – To ensure good user experience and client-side form validation
+
 	b. PHP/MySQL – To allow users to store their information and login to the system
+
 	c. AJAX – To allow users user your site seamlessly by requesting data in the background
+
 	d. XML – Create a XML document and parse/display data to the user (use can use SimpleXML)
 
 4.	Try to adopt the Model View Controller (MVC) style to develop your system
